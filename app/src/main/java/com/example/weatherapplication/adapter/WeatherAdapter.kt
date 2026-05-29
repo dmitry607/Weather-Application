@@ -81,6 +81,7 @@ class WeatherAdapter(private val items: List<CityWeatherItem>) :
             }
         }
 
+
         private fun bindCurrentWeather(item: CityWeatherItem) {
             val cw = item.weatherResponse?.currentWeather ?: return
             tvEmoji.text = WeatherUtils.getWeatherEmoji(cw.weatherCode, cw.isDay)
