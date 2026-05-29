@@ -1,15 +1,26 @@
+# Android
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.apk
+*.aab
+captures/
+*.keystore
+
+# Java/Kotlin
+*.class
+
+# OS files
 .DS_Store
-/build
-/captures
+Thumbs.db
+
+# Logs
+*.log
+
+# Other
 .externalNativeBuild
 .cxx
-local.properties
+*.lokal
